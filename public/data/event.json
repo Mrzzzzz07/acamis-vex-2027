@@ -1,0 +1,318 @@
+{
+  "name": "ACAMIS VEX Nationals 2027",
+  "season": "2026–2027",
+  "date": "19–21 February 2027 (provisional)",
+  "location": "Beijing City International School (BCIS)",
+  "gameNames": {
+    "V5RC": "Override",
+    "IQ": "Level Up"
+  },
+  "notice": "Registration, the final schedule and event-specific documents are awaiting organizer confirmation. See Live Results for official VEX Events links.",
+  "resultsLinks": {
+    "V5RC": "https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-27-4330.html#results-",
+    "IQ": "https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-27-4594.html#results-"
+  },
+  "guide": [
+    {
+      "title": "Venue & Address",
+      "body": "BCIS main campus: No. 77 Baiziwan Nan Er Road, Chaoyang District, Beijing 100022, China.",
+      "links": [
+        {
+          "label": "Amap directions",
+          "url": "https://www.amap.com/search?query=Beijing%20City%20International%20School"
+        },
+        {
+          "label": "Baidu Maps directions",
+          "url": "https://map.baidu.com/search/Beijing%20City%20International%20School"
+        },
+        {
+          "label": "BCIS website",
+          "url": "https://www.bcis.cn/"
+        }
+      ],
+      "section": "coaches"
+    },
+    {
+      "section": "coaches",
+      "title": "Hotel & Accommodation",
+      "body": ""
+    },
+    {
+      "section": "coaches",
+      "title": "Travel & Transportation",
+      "body": ""
+    },
+    {
+      "title": "Registration & Check-in",
+      "body": "Entry requirements, registration fees, payment instructions, check-in details and roster deadlines are pending.",
+      "links": [
+        {
+          "label": "VEX Events",
+          "url": "https://events.vex.com/"
+        },
+        {
+          "label": "RobotEvents",
+          "url": "https://www.robotevents.com/"
+        }
+      ],
+      "section": "coaches"
+    },
+    {
+      "section": "coaches",
+      "title": "Meals & Catering",
+      "body": ""
+    },
+    {
+      "section": "coaches",
+      "title": "Campus Access & Parking",
+      "body": ""
+    },
+    {
+      "section": "coaches",
+      "title": "Coach Supervision & Visitor Policies",
+      "body": ""
+    },
+    {
+      "section": "coaches",
+      "title": "Wi-Fi & Visitor Services",
+      "body": ""
+    },
+    {
+      "section": "coaches",
+      "title": "First Aid & Emergency Contacts",
+      "body": ""
+    },
+    {
+      "section": "coaches",
+      "title": "Organizer Contacts",
+      "body": ""
+    },
+    {
+      "section": "coaches",
+      "title": "Event Information Packet",
+      "body": ""
+    },
+    {
+      "title": "Livestream",
+      "body": "Broadcast links and times for the V5RC and VEX IQ fields will be posted here when confirmed. A mainland China-accessible stream will be listed if available.",
+      "section": "coaches"
+    },
+    {
+      "title": "The Games",
+      "body": "This season, V5RC teams compete in Override, stacking pins and cups and controlling field toggles. VEX IQ teams play Level Up, placing bean bags in goals at different heights. Consult the current official manuals for the rules in effect on competition day.",
+      "links": [
+        {
+          "label": "Override game manual",
+          "url": "https://www.vexrobotics.com/override-manual"
+        },
+        {
+          "label": "Level Up game manual",
+          "url": "https://www.vexrobotics.com/level-up-manual"
+        }
+      ],
+      "section": "teams",
+      "image": "./assets/photos/robots-on-field.jpg",
+      "imageAlt": "Robots competing on a VEX field at a previous event",
+      "imageCredit": "Archive photo · © BCIS"
+    },
+    {
+      "section": "teams",
+      "title": "Competition Format",
+      "body": "The event-specific match format, qualification rounds, alliance selection, finals and skills schedule are pending."
+    },
+    {
+      "section": "teams",
+      "title": "Robot Inspection",
+      "body": "Prepare your robot for inspection using the current official requirements. Inspection times and locations are pending.",
+      "links": [
+        {
+          "label": "Competition documentation and inspection resources",
+          "url": "https://www.vexrobotics.com/competition-documentation"
+        }
+      ]
+    },
+    {
+      "title": "Engineering Notebook & Judging",
+      "body": "Judging considers the engineering design process, team interviews and judges’ observations. Prepare the engineering notebook and ensure students can explain their own work. Submission format, deadline, interview rooms and judging panels are pending.",
+      "links": [
+        {
+          "label": "Guide to Judging",
+          "url": "https://kb.roboticseducation.org/hc/en-us/articles/4788499711127"
+        },
+        {
+          "label": "Student-Centered Policy",
+          "url": "https://kb.roboticseducation.org/hc/en-us/articles/4826690866967"
+        }
+      ],
+      "section": "teams"
+    },
+    {
+      "section": "teams",
+      "title": "Field & Pit Map",
+      "body": ""
+    },
+    {
+      "section": "teams",
+      "title": "Practice & Robot Skills",
+      "body": ""
+    },
+    {
+      "section": "teams",
+      "title": "Queueing & Match Procedures",
+      "body": ""
+    },
+    {
+      "section": "teams",
+      "title": "Team Directory & Pit Assignments",
+      "body": ""
+    },
+    {
+      "section": "teams",
+      "title": "Robot Storage & Charging",
+      "body": ""
+    },
+    {
+      "title": "Competition Rules & Conduct",
+      "body": "Follow the applicable game manual, student-centered policy, safety requirements and organizer instructions. Event-specific dispute procedures and pit access rules are pending.",
+      "links": [
+        {
+          "label": "VEX Robotics",
+          "url": "https://www.vexrobotics.com/"
+        },
+        {
+          "label": "REC Foundation",
+          "url": "https://www.roboticseducation.org/"
+        }
+      ],
+      "section": "teams"
+    },
+    {
+      "title": "Technical Resources",
+      "body": "Official learning, programming and community resources for team preparation.",
+      "links": [
+        {
+          "label": "VEX Library",
+          "url": "https://kb.vex.com/"
+        },
+        {
+          "label": "VEXcode",
+          "url": "https://www.vexrobotics.com/vexcode"
+        },
+        {
+          "label": "VEX Forum (community discussion)",
+          "url": "https://www.vexforum.com/"
+        }
+      ],
+      "section": "teams"
+    },
+    {
+      "title": "2027 Award List & Qualification",
+      "body": "The confirmed awards by division, quantities, qualification spots and winners will be published when available. The categories below are reference examples, not a confirmed award list for this event.",
+      "image": "./assets/photos/award-plaque.jpg",
+      "imageAlt": "Assembly of a VEX Excellence Award from a previous event",
+      "imageCredit": "Archive photo · © BCIS",
+      "section": "awards",
+      "group": "overview",
+      "links": [
+        {
+          "label": "Official award guidance",
+          "url": "https://kb.roboticseducation.org/hc/en-us/articles/4912455338391-Robotics-Guide-to-Judging-Awards"
+        },
+        {
+          "label": "Award descriptions and official judging resources",
+          "url": "https://kb.roboticseducation.org/hc/en-us/articles/33153476484375-Robotics-Guide-to-Judging-Official-Judging-Resources"
+        }
+      ]
+    },
+    {
+      "section": "awards",
+      "title": "Awards Ceremony & Winners",
+      "body": "",
+      "group": "overview"
+    },
+    {
+      "section": "awards",
+      "title": "Tournament Champions",
+      "body": "The V5RC alliance that wins the elimination tournament.",
+      "group": "performance"
+    },
+    {
+      "section": "awards",
+      "title": "Teamwork Champions",
+      "body": "The VEX IQ alliance with the winning result in the teamwork finals.",
+      "group": "performance"
+    },
+    {
+      "section": "awards",
+      "title": "Robot Skills Champion",
+      "body": "The team with the highest combined robot skills result under the applicable competition rules.",
+      "group": "performance"
+    },
+    {
+      "section": "awards",
+      "title": "Excellence Award",
+      "body": "Honors outstanding overall achievement across engineering design, judging and competition performance.",
+      "group": "judged"
+    },
+    {
+      "section": "awards",
+      "title": "Design Award",
+      "body": "Celebrates a strong engineering process demonstrated through documentation, interviews and effective team organization.",
+      "group": "judged"
+    },
+    {
+      "section": "awards",
+      "title": "Innovate Award",
+      "body": "Highlights a clearly documented and distinctive design solution developed by the team.",
+      "group": "judged"
+    },
+    {
+      "section": "awards",
+      "title": "Think Award",
+      "body": "Recognizes thoughtful programming and effective software solutions.",
+      "group": "judged"
+    },
+    {
+      "section": "awards",
+      "title": "Amaze Award",
+      "body": "Highlights a robot that performs reliably and competitively.",
+      "group": "judged"
+    },
+    {
+      "section": "awards",
+      "title": "Build Award",
+      "body": "Celebrates careful construction, durability and attention to mechanical detail.",
+      "group": "judged"
+    },
+    {
+      "section": "awards",
+      "title": "Create Award",
+      "body": "Honors imaginative engineering solutions to the game challenge.",
+      "group": "judged"
+    },
+    {
+      "section": "awards",
+      "title": "Judges Award",
+      "body": "Acknowledges a team's distinctive achievements, perseverance or exceptional effort.",
+      "group": "judged"
+    },
+    {
+      "section": "awards",
+      "title": "Inspire Award",
+      "body": "Honors a team whose enthusiasm and positive example motivate others.",
+      "group": "judged"
+    },
+    {
+      "section": "awards",
+      "title": "Sportsmanship Award",
+      "body": "Recognizes teams that support others, compete fairly and demonstrate respect.",
+      "group": "recognition"
+    },
+    {
+      "section": "awards",
+      "title": "Energy Award",
+      "body": "Celebrates enthusiasm and a lively, welcoming presence at the competition.",
+      "group": "recognition"
+    }
+  ]
+}

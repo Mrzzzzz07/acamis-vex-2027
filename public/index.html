@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1018">
+  <meta name="description" content="Schedule, match results and practice scoring for the ACAMIS VEX Nationals.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="./src/brand.css">
+  <title>ACAMIS · VEX Nationals</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="#/home">ACAMIS VEX Nationals</a>
+    <nav aria-label="Main navigation"></nav>
+    <button id="install" hidden>Install App</button>
+  </header>
+  <div class="statusbar">
+    <span>Preview · Sample data</span>
+    <span id="network"></span>
+  </div>
+  <main id="main" tabindex="-1">
+    <p>Loading event information…</p>
+  </main>
+  <footer class="event-footer">
+    <ul class="event-logos" aria-label="Event organization, school and competition logos">
+      <li class="event-logo event-logo--acamis">
+        <img src="./assets/logos/acamis.png" alt="Association of China and Mongolia International Schools (ACAMIS)" width="595" height="363">
+      </li>
+      <li class="event-logo event-logo--bcis">
+        <img src="./assets/logos/bcis.png" alt="Beijing City International School (BCIS)" width="1040" height="465">
+      </li>
+      <li class="event-logo">
+        <img src="./assets/logos/vex-v5.png" alt="VEX V5 Robotics Competition" width="1000" height="429">
+      </li>
+      <li class="event-logo">
+        <img src="./assets/logos/vex-iq.png" alt="VEX IQ Robotics Competition" width="1000" height="439">
+      </li>
+    </ul>
+  </footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
